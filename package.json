@@ -1,0 +1,22 @@
+{
+  "name": "identity-service",
+  "version": "0.1.0",
+  "description": "Accounts, sign-in, and session service for Robobites delivery clients.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node -e \"import('./src/app.js').then(() => console.log('identity-service loaded'))\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "nanoid": "^5.0.9"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
